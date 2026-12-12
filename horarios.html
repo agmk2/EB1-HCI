@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huerto Vecinal - Horarios</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header>
+        <h1>🌱 Huerto Vecinal</h1>
+        <nav>
+            <ul>
+                <li><a href="plantas.html">Plantas</a></li>
+                <li><a href="herramientas.html">Herramientas</a></li>
+                <li><a href="horarios.html" class="activo">Horarios</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2 class="titulo-pagina">Horario Personal del Huerto</h2>
+
+        <!-- Combo box de selección -->
+        <div class="selector-contenedor">
+            <label for="selector-persona"><strong>Seleccionar vecino:</strong></label>
+            <select id="selector-persona">
+                <option value="persona1">Persona 1</option>
+                <option value="persona2">Persona 2</option>
+                <option value="persona3">Persona 3</option>
+            </select>
+        </div>
+
+        <!-- Perfil y horario -->
+        <section class="perfil-contenedor">
+            <div class="perfil-cabecera">
+                <img id="perfil-foto" src="https://placehold.co/120x120/4FC3F7/FFFFFF?text=P1" alt="Foto de perfil">
+                <div>
+                    <h3 id="perfil-nombre">Persona 1</h3>
+                    <p id="perfil-rol">Encargado de parcela A - Turno mañana</p>
+                </div>
+            </div>
+
+            <table class="tabla-horario">
+                <thead>
+                    <tr>
+                        <th>Hora</th>
+                        <th>Lunes</th>
+                        <th>Martes</th>
+                        <th>Miércoles</th>
+                        <th>Jueves</th>
+                        <th>Viernes</th>
+                    </tr>
+                </thead>
+                <tbody id="cuerpo-horario">
+                    <!-- Se llena automáticamente con jQuery -->
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

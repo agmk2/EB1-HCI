@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huerto Vecinal - Plantas</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header>
+        <h1>🌱 Huerto Vecinal</h1>
+        <nav>
+            <ul>
+                <li><a href="plantas.html" class="activo">Plantas</a></li>
+                <li><a href="herramientas.html">Herramientas</a></li>
+                <li><a href="horarios.html">Horarios</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2 class="titulo-pagina">Almanaque de Plantas</h2>
+
+        <div class="almanaque-contenedor">
+            <!-- Menú izquierdo tipo almanaque -->
+            <section class="almanaque-grid">
+                <div class="planta-card seleccionada" data-planta="tomate">
+                    <img src="https://placehold.co/150x150/F2F4F4/2C3E50?text=Tomate" alt="Tomate">
+                    <p>Tomate</p>
+                </div>
+                <div class="planta-card" data-planta="lechuga">
+                    <img src="https://placehold.co/150x150/F2F4F4/2C3E50?text=Lechuga" alt="Lechuga">
+                    <p>Lechuga</p>
+                </div>
+                <div class="planta-card" data-planta="albahaca">
+                    <img src="https://placehold.co/150x150/F2F4F4/2C3E50?text=Albahaca" alt="Albahaca">
+                    <p>Albahaca</p>
+                </div>
+                <div class="planta-card" data-planta="zanahoria">
+                    <img src="https://placehold.co/150x150/F2F4F4/2C3E50?text=Zanahoria" alt="Zanahoria">
+                    <p>Zanahoria</p>
+                </div>
+                <div class="planta-card" data-planta="fresa">
+                    <img src="https://placehold.co/150x150/F2F4F4/2C3E50?text=Fresa" alt="Fresa">
+                    <p>Fresa</p>
+                </div>
+                <div class="planta-card" data-planta="menta">
+                    <img src="https://placehold.co/150x150/F2F4F4/2C3E50?text=Menta" alt="Menta">
+                    <p>Menta</p>
+                </div>
+            </section>
+
+            <!-- Panel derecho: Detalles de la planta seleccionada -->
+            <section class="almanaque-ficha">
+                <div class="ficha-cabecera">
+                    <img id="ficha-img" src="https://placehold.co/150x150/F2F4F4/2C3E50?text=Tomate" alt="Planta seleccionada">
+                    <h3 id="ficha-nombre">Tomate</h3>
+                </div>
+
+                <div class="ficha-datos">
+                    <p><strong>Riego:</strong> <span id="ficha-riego">Cada 2 días, directo a la base sin mojar las hojas.</span></p>
+                    <p><strong>Requisitos:</strong> <span id="ficha-requisitos">Sol directo (6-8 horas diarias) y tierra rica en compost.</span></p>
+                    <p><strong>Cuidados:</strong> <span id="ficha-cuidados">Colocar tutores para sostener el tallo y podar brotes laterales.</span></p>
+                </div>
+
+                <button id="btn-mas-detalles" class="btn-celeste" type="button">Ver más detalles</button>
+
+                <!-- Despliegue más detallado -->
+                <div id="detalles-extra" class="detalles-extra">
+                    <p><strong>Época de siembra:</strong> <span id="extra-siembra">Primavera y principios de verano.</span></p>
+                    <p><strong>Tiempo de cosecha:</strong> <span id="extra-cosecha">70 a 90 días después del trasplante.</span></p>
+                    <p><strong>Plagas comunes:</strong> <span id="extra-plagas">Pulgón y mosca blanca.</span></p>
+                    <p><strong>Consejo del huerto:</strong> <span id="extra-consejo">Plantar albahaca cerca ayuda a repeler insectos de forma natural.</span></p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
